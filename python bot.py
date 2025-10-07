@@ -3,7 +3,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, ContextTypes
 
 # 🔑 Reemplaza este token con el tuyo de @BotFather
-TOKEN = "AQUI_VA_TU_TOKEN"
+TOKEN = "8406287053:AAGDq7Hn6oT5CqppUnxo3zANIHXfUSDO3JY"
 
 # --- Comando /start ---
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
